@@ -1,5 +1,15 @@
 # Changelog — Tech Radar self-hosted
 
+## 1.0.26 — 2026-12-12
+
+Automatic release after #135 (Upstream sync 2026-12-12: Radari names).
+
+- [changed] Use the Radari name in downloads, Archy's greeting and placeholders (#126)
+- [changed] [autofix] fix 1 CI failure(s) and 15 scan finding(s) (#116)
+- [changed] ci: cancel superseded branch runs on concurrency group
+- [changed] ci: route workflows locally with approval-gated external fallback [skip ci]
+- [changed] chore: disable CodeRabbit reviews
+
 ## 1.0.25 — 2026-12-11
 
 Automatic release after #129 (Upstream sync 2026-12-11 (2): scan workflow hardening).
