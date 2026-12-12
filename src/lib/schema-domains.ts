@@ -158,5 +158,5 @@ export function schemaTableNames(
       if (end.startsWith("public.")) names.add(end.slice("public.".length));
     }
   }
-  return [...names].sort();
+  return [...names].sort((a, b) => a.localeCompare(b));
 }

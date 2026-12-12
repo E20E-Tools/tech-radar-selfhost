@@ -32,7 +32,7 @@ export function neededFonts(values: string[], extra: string[] = []): string[] {
     const f = firstFamily(v);
     if (f && known(f)) out.add(f);
   }
-  return [...out].filter(known).sort();
+  return [...out].filter(known).sort((a, b) => a.localeCompare(b));
 }
 
 /** The site's own stylesheet for one family, or null for a family it does not serve. */
