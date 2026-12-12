@@ -136,7 +136,7 @@ export function QrShare({ asMenuItem = false }: { asMenuItem?: boolean }) {
           <div className="flex flex-wrap justify-center gap-2">
             {src && (
               <Button asChild variant="outline" size="sm">
-                <a href={src} download="tech-radar-qr.png">
+                <a href={src} download="radari-qr.png">
                   {tx("Download")}
                 </a>
               </Button>

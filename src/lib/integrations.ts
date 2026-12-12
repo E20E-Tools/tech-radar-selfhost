@@ -144,7 +144,7 @@ export const CONNECTORS: ConnectorDef[] = [
       {
         key: "channel",
         label: "Channel name (for reference)",
-        placeholder: "#tech-radar",
+        placeholder: "#radari",
       },
     ],
     setup: [
@@ -167,7 +167,7 @@ export const CONNECTORS: ConnectorDef[] = [
       {
         key: "channel",
         label: "Channel name (for reference)",
-        placeholder: "#tech-radar",
+        placeholder: "#radari",
       },
     ],
     setup: [

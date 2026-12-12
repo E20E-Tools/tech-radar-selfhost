@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-12 — Downloads and Archy use the Radari name
+
+- Downloaded file names, Archy's greeting and the channel placeholder say Radari. URLs, stored keys and ticket labels are unchanged.
+
 ## 2026-12-11 — Component map runs on our own servers
 
 - The daily `component-map.yml` workflow now runs on the self-hosted runners like every other workflow; GitHub-hosted minutes are no longer paid for.

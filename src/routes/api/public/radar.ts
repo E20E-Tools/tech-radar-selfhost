@@ -49,7 +49,7 @@ export const Route = createFileRoute("/api/public/radar")({
             headers: {
               ...headers,
               "Content-Type": "text/csv; charset=utf-8",
-              "Content-Disposition": 'attachment; filename="tech-radar.csv"',
+              "Content-Disposition": 'attachment; filename="radari.csv"',
             },
           });
         }
