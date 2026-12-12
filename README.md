@@ -1,6 +1,6 @@
-# Tech Radar — self-hosted
+# Radari — self-hosted
 
-Run [Tech Radar](https://github.com/E20E-Tools/Radari-Main) on any server you own, inside your
+Run [Radari](https://github.com/E20E-Tools/Radari-Main) on any server you own, inside your
 organization's network or on the internet, **without Supabase, Neon or Vercel**. All you need is
 Docker, or a Kubernetes cluster if you have one. Nothing is sent to an outside service unless you
 turn on a feature that needs one (mail, AI).
@@ -36,7 +36,7 @@ turn on a feature that needs one (mail, AI).
 ## One command
 
 The installer checks what the platform needs and installs what is missing (Docker on a new server;
-kubectl and helm for a cluster). It asks only that platform's questions, installs Tech Radar, and
+kubectl and helm for a cluster). It asks only that platform's questions, installs Radari, and
 prints the admin setup link. Run it again later and it finds the installation and updates it: your
 settings are kept and a backup is taken first.
 
@@ -61,7 +61,7 @@ With options such as `-Yes`, `-Address`, `-Uninstall` or `-Purge`, run it as
 `& ([scriptblock]::Create((irm …/deploy/install.ps1))) -Yes`.
 
 Without questions: add `--yes --address radar.example.com`. To see what it would do: add `--check`.
-To remove Tech Radar: `--uninstall` (its data stays, so installing again picks it up) or
+To remove Radari: `--uninstall` (its data stays, so installing again picks it up) or
 `--uninstall --purge` (the data too; on Docker the backups are copied out first). All options:
 `deploy/install.sh --help`, or the [installer guide](docs/en/install.md#one-command). The sections
 below are the same steps by hand.
@@ -99,7 +99,7 @@ Amazon Linux 2023; amd64 or arm64), 1 vCPU, 2 GB RAM, 10 GB disk. For a public s
 
 **Step 1 — Prepare the server (new Linux server, optional).** Installs Docker and everything the
 features need (firewall, NFS client, cron, clock, swap, security updates), checks the HTTPS
-requirements, downloads Tech Radar to `/opt/tech-radar` and offers to start the wizard:
+requirements, downloads Radari to `/opt/tech-radar` and offers to start the wizard:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/E20E-Tools/Radari/main/prepare-server.sh | sudo bash
