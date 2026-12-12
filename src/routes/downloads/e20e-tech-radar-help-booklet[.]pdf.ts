@@ -23,7 +23,7 @@ export const Route = createFileRoute("/downloads/e20e-tech-radar-help-booklet.pd
         return new Response(response.body, {
           headers: {
             "Content-Type": "application/pdf",
-            "Content-Disposition": 'attachment; filename="e20e-tech-radar-help-booklet.pdf"',
+            "Content-Disposition": 'attachment; filename="radari-help-booklet.pdf"',
             "Cache-Control": "no-store",
           },
         });

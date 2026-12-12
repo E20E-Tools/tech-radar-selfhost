@@ -33,8 +33,12 @@ for (const action of ["create", "email", "password", "suspend", "reactivate", "d
   });
 }
 test("R03 explicit disabled and known pre-migration absence retain legacy compatibility", async () => {
-  await authorizeIdentityMutation(client({ execution_enabled: false }), "target", "email");
-  await authorizeIdentityMutation(client(null, { code: "42P01" }), "target", "email");
+  await expect(
+    authorizeIdentityMutation(client({ execution_enabled: false }), "target", "email"),
+  ).resolves.toBeUndefined();
+  await expect(
+    authorizeIdentityMutation(client(null, { code: "42P01" }), "target", "email"),
+  ).resolves.toBeUndefined();
 });
 for (const [data, error] of [
   [null, null],

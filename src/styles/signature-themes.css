@@ -1494,7 +1494,7 @@
 }
 @keyframes city-roof-pulse {
   50% {
-    r: 2.8;
+    r: 2.8px;
   }
 }
 @keyframes city-roof-fade {

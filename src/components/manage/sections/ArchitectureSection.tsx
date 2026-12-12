@@ -186,7 +186,7 @@ function DiagramCard({ def }: { def: DiagramDef }) {
         svgUrl={def.svg}
         pngUrl={def.png}
         alt={tx(def.alt)}
-        fileName={`tech-radar-${def.id}`}
+        fileName={`radari-${def.id}`}
       />
     </section>
   );
@@ -206,7 +206,7 @@ function CodeGraphCard() {
     setBusy(true);
     try {
       const m = await import("../../../../diagrams/code-graph.html?raw");
-      save(new Blob([m.default], { type: "text/html" }), "tech-radar-code-graph.html");
+      save(new Blob([m.default], { type: "text/html" }), "radari-code-graph.html");
     } finally {
       setBusy(false);
     }

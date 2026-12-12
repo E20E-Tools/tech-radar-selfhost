@@ -43,7 +43,7 @@ function Item({ icon: Icon, children, badge, onSelect, href, to, inMenu, closeMo
       {body}
     </Link>
   ) : href ? (
-    <a href={href} download="e20e-tech-radar-help-booklet.pdf" className={cls}>
+    <a href={href} download="radari-help-booklet.pdf" className={cls}>
       {body}
     </a>
   ) : (
